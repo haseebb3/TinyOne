@@ -1,0 +1,187 @@
+/* ------------------------hero section---------------------------- */
+.heroSection {
+  /* height: 100vh; */
+  background-color: #fbdb00;
+  padding: 60px 0 105px;
+}
+
+.heroSection header {
+  margin-bottom: 65px;
+}
+
+.heroSection a img {
+  width: 150px;
+  height: 43px;
+}
+
+.navbar ul li {
+  display: inline-block;
+}
+
+.navbar li .active {
+  font-weight: 400;
+}
+.navbar li a {
+  display: inline-block;
+  padding: 10px;
+  margin-right: 55px;
+  font-weight: bold;
+  font-size: 22px;
+  color: #010101;
+}
+
+.heroSection .inspiration h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #010101;
+}
+
+.heroSection .inspiration h2 {
+  margin-bottom: 23px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #313841;
+}
+
+.heroSection .inspiration p {
+  margin-bottom: 40px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #555555;
+}
+
+.brand-icons li {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+.brand-icons li a {
+  font-size: 42px;
+  color: #010101;
+}
+
+.heroSection .inspiration {
+  margin-top: 70px;
+}
+
+/* ------------------------features section---------------------------- */
+
+.featuresSection {
+  padding: 120px 0 0;
+  /* margin: 120px 0 80px; */
+  /* background-color: red; */
+}
+ .featuresSection .features h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #010101;
+}
+
+.featuresSection .features h2 {
+  text-align: center;
+  margin-bottom: 95px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #313841;
+}
+
+
+.featuresSection .featuresInfo h1 {
+  font-size: 22px;
+  color: #010101;
+  font-weight: bold;
+}
+
+.featuresSection .container .col-4{
+  margin-bottom: 90px;
+}
+
+
+
+.featuresSection .featuresWithLogos i{
+  color: #010101;
+  font-size: 22px;
+  font-weight: 400; 
+}
+
+.featuresSection .featuresInfo h4{
+  font-size: 16px;
+  color: #313841;
+  font-weight: 400;
+  margin-bottom: 20px;
+} 
+
+
+/* ------------------------footer section---------------------------- */
+
+.footerSection{
+  background-color: #010101;
+  padding: 98px 0 140px;
+}
+
+.footerSection .footerInfo h1{
+  font-size: 32px;
+  font-weight: 400;
+  color:#fbdb00;
+  text-align: center;
+  margin-bottom: 24px;
+}
+.footerSection .footerInfo h2{
+  font-size: 20px;
+  font-weight: 400;
+  color:#898989;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.footerSection .footerInfo .input{
+  width: 70%;
+  height: 50px;
+  border-radius: 7px;
+  margin-right: 20px;
+}
+
+.footerSection .footerInfo .button{
+  width: 150px;
+  border-radius: 7px;
+  height: 50px;
+  background-color: #fbdb00;
+}
+
+.footerSection .footerInfo input::placeholder{
+  font-size: 16px;
+  font-weight: 400;
+  color: #898989;
+  padding-left: 20px;
+
+}
+
+.footerSection .footerInfo .inputSub{
+  margin-bottom: 80px;
+  text-align: center;
+}
+.footerSection .socialIcons{
+  margin-bottom: 130px;
+}
+.footerSection .socialIcons li{
+  display: inline-block;
+  margin-right: 30px;
+}
+
+.footerSection .socialIcons li i{
+  font-size: 42px;
+  color: #fbdb00;
+  font-weight: 400;
+}
+
+.footerSection .address li a{
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: right;
+}
+
+
